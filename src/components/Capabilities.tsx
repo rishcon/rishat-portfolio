@@ -166,7 +166,7 @@ export default function Capabilities() {
             fontWeight: 300,
           }}
         >
-          02 / ЧТО Я ДЕЛАЮ
+          03 / ЧТО Я ДЕЛАЮ
         </span>
         <h2
           className="reveal reveal-delay-1"

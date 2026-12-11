@@ -130,7 +130,7 @@ export default function Stack() {
               fontWeight: 300,
             }}
           >
-            03 / STACK
+            04 / STACK
           </span>
           <h2
             className="reveal reveal-delay-1"

@@ -147,7 +147,7 @@ export default function Hero({ onOpenBrief }: { onOpenBrief: () => void }) {
 
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", alignItems: "flex-start" }}>
               <a
-                href="#capabilities"
+                href="#projects"
                 style={{
                   fontFamily: "'Manrope', sans-serif",
                   fontWeight: 700,
@@ -165,7 +165,7 @@ export default function Hero({ onOpenBrief }: { onOpenBrief: () => void }) {
                 onMouseEnter={(e) => (e.currentTarget.style.gap = "14px")}
                 onMouseLeave={(e) => (e.currentTarget.style.gap = "8px")}
               >
-                Что я могу сделать <span aria-hidden="true">↓</span>
+                Смотреть проекты <span aria-hidden="true">↓</span>
               </a>
               <button
                 type="button"

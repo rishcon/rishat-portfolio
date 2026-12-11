@@ -72,7 +72,7 @@ export default function Process() {
             fontWeight: 300,
           }}
         >
-          04 / PROCESS
+          05 / PROCESS
         </span>
         <h2
           className="reveal reveal-delay-1"

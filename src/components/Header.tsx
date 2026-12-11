@@ -55,6 +55,7 @@ export default function Header({ onOpenBrief }: { onOpenBrief: () => void }) {
 
   const navLinks = [
     { label: "Обо мне", href: "#intro" },
+    { label: "Проекты", href: "#projects" },
     { label: "Услуги", href: "#capabilities" },
     { label: "Стек", href: "#stack" },
     { label: "Контакты", href: "#contact" },
@@ -138,6 +139,8 @@ export default function Header({ onOpenBrief }: { onOpenBrief: () => void }) {
                   color: "#686868",
                   textDecoration: "none",
                   minHeight: "44px",
+                  minWidth: "44px",
+                  justifyContent: "center",
                   display: "inline-flex",
                   alignItems: "center",
                   transition: "color 0.2s",
@@ -248,21 +251,24 @@ export default function Header({ onOpenBrief }: { onOpenBrief: () => void }) {
           zIndex: 99,
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
-          padding: "40px",
+          overflowY: "auto",
+          padding: "88px 32px 24px",
           transition: "opacity 0.4s cubic-bezier(0.22,1,0.36,1), visibility 0.4s",
           opacity: menuOpen ? 1 : 0,
           visibility: menuOpen ? "visible" : "hidden",
           pointerEvents: menuOpen ? "all" : "none",
         }}
       >
-        <nav style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
+        <nav style={{ display: "flex", flexDirection: "column", gap: "clamp(8px, 3vh, 28px)", marginBlock: "auto" }}>
           {navLinks.map((link) => (
             <a
               key={link.href + link.label}
               href={link.href}
               onClick={() => setMenuOpen(false)}
               style={{
+                display: "flex",
+                alignItems: "center",
+                minHeight: "44px",
                 fontFamily: "'Manrope', sans-serif",
                 fontWeight: 700,
                 fontSize: "clamp(28px, 8vw, 48px)",
@@ -281,6 +287,7 @@ export default function Header({ onOpenBrief }: { onOpenBrief: () => void }) {
               onOpenBrief();
             }}
             style={{
+              minHeight: "44px",
               fontFamily: "'Manrope', sans-serif",
               fontWeight: 700,
               fontSize: "clamp(28px, 8vw, 48px)",

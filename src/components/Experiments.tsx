@@ -56,7 +56,7 @@ export default function Experiments() {
               fontWeight: 300,
             }}
           >
-            05 / BEYOND
+            06 / BEYOND
           </span>
           <h2
             className="reveal reveal-delay-1"

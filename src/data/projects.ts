@@ -3,12 +3,12 @@ export interface Project {
   number: string;
   name: string;
   category: string;
-  industry: string;
   description: string;
   tags: string[];
   url: string;
-  image: string;
   imageAlt: string;
+  mobileAlt: string;
+  mobileHeight: number;
   accent: string;
 }
 
@@ -17,42 +17,42 @@ export const projects: Project[] = [
     id: "liberty-stom",
     number: "01",
     name: "LIBERTY STOM",
-    category: "Стоматология / Commercial Website",
-    industry: "Healthcare",
+    category: "Стоматология · Концепт",
     description:
-      "Концепт современного сайта частной стоматологии в Астане. Акцент на доверии, услугах, врачах и записи пациентов.",
-    tags: ["React", "TypeScript", "Responsive UI", "UX/UI", "Frontend"],
+      "На сайте клиники можно выбрать направление лечения, познакомиться с врачом и найти ближайший из трёх филиалов в Астане.",
+    tags: ["React", "TypeScript"],
     url: "https://liberty-stom-blue.vercel.app/",
-    image: "/projects/liberty-stom.webp",
-    imageAlt: "Liberty Stom, сайт стоматологической клиники",
-    accent: "#E8E4DC",
+    imageAlt: "Главная Liberty Stom с фотографией консультации и ссылкой на запись",
+    mobileAlt: "Каталог услуг Liberty Stom на телефоне с ценами на имплантацию и брекеты",
+    mobileHeight: 1140,
+    accent: "#DFE4DA",
   },
   {
     id: "aisdent",
     number: "02",
     name: "AISDENT",
-    category: "Dental Clinic / Web Design & Development",
-    industry: "Healthcare",
+    category: "Семейная стоматология",
     description:
-      "Современный сайт стоматологической клиники с чистой визуальной системой, понятной структурой услуг и акцентом на конверсию.",
-    tags: ["React", "TypeScript", "UI Development", "Responsive", "Landing"],
+      "На одной странице собраны цены на лечение и профили врачей. На телефоне кнопки звонка и записи закреплены внизу экрана.",
+    tags: ["React", "TypeScript"],
     url: "https://aisdent-j8gc.vercel.app/",
-    image: "/projects/aisdent.webp",
-    imageAlt: "Aisdent, стоматологическая клиника",
-    accent: "#EAE8E1",
+    imageAlt: "Главная Ais Dent с фотографией детского приёма и кнопками связи",
+    mobileAlt: "Ais Dent на телефоне, внизу экрана закреплена панель записи",
+    mobileHeight: 1080,
+    accent: "#DCE3EB",
   },
   {
     id: "impala-beauty",
     number: "03",
     name: "IMPALA BEAUTY BRAND",
-    category: "Beauty / Brand Website",
-    industry: "Lifestyle",
+    category: "Салон красоты",
     description:
-      "Премиальный сайт для beauty-бренда в Астане: услуги, прайс, фотографии, отзывы и онлайн-запись.",
-    tags: ["React", "TypeScript", "Editorial Design", "Responsive", "SEO"],
+      "Фотографии показывают, как выглядит салон в Астане. На той же странице можно выбрать процедуру, узнать цену и записаться.",
+    tags: ["React", "TypeScript"],
     url: "https://impala-psi.vercel.app/",
-    image: "/projects/impala-beauty.jpg",
-    imageAlt: "Impala Beauty Brand, beauty-студия",
-    accent: "#E6E1D8",
+    imageAlt: "Главная Impala Beauty Brand с фотографией входа в салон и светлым шрифтом на тёмном фоне",
+    mobileAlt: "Мобильная главная Impala с кнопкой записи поверх фотографии салона",
+    mobileHeight: 1080,
+    accent: "#DCCFC1",
   },
 ];
